@@ -1,16 +1,54 @@
 :root {
     --borders: rgb(227, 252, 255);
+    --BodyWrapperBackground: black;
+    --PrimaryNavBackgroundColor: rgb(16, 17, 24);
+    --SecondaryNavBackgroundColor: rgb(16, 17, 24);
+    --ButtonBackground: rgb(37, 39, 59);
+    --InputBackgroundColor: rgb(24, 25, 38);
+    --InputHoverBackgroundColor: rgb(37, 39, 59);
+    --InputFocusBackgroundColor: rgb(42, 45, 72);
+    --DefaultTextFontFamily: 'Times New Roman', Times, serif;
+    --NavPaneBackgroundColor: var(--InputFocusBackgroundColor);
+    --NotificationUnseenBG: rgb(42, 45, 72);
+    --LinkColor: rgb(0, 221, 255);
+    --NavUpdatesIndicatorColor: rgb(0, 208, 255);
 }
 
-modulegroup:has(#studiomodule) {
+.PageModule>.Content, module:has(>#StudioModule) {
     border: 3px solid var(--borders);
+    background-color: rgb(21, 22, 26);
 }
+
+body {
+    background-color: #1d1d1d;
+    background-image: url(https://raw.githubusercontent.com/itsoutchy-projects/itsoutchy-presents-gb-style/refs/heads/main/ITSOUTCHY%20PRESENTS%20background.png);
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    background-size: cover;
+}
+
+/* html {
+    background: url("https://raw.githubusercontent.com/itsoutchy-projects/itsoutchy-presents-gb-style/refs/heads/main/ITSOUTCHY%20PRESENTS%20background.png") center/cover no-repeat fixed;
+} */
 
 #BodyWrapper {
     border: 3px solid var(--borders);
     background-color: black;
+    background-image: none;
 }
 
 .PageModule {
     border: 3px solid var(--borders);
+}
+
+#Mod_Profile {
+    #HeadlineBackground {
+        display: none;
+    }
+    #PageBackground {
+        display: none;
+    }
+    #Headline {
+        text-align: center;
+    }
 }
