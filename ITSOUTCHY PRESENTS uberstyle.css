@@ -1,0 +1,16 @@
+:root {
+    --borders: rgb(227, 252, 255);
+}
+
+modulegroup:has(#studiomodule) {
+    border: 3px solid var(--borders);
+}
+
+#BodyWrapper {
+    border: 3px solid var(--borders);
+    background-color: black;
+}
+
+.PageModule {
+    border: 3px solid var(--borders);
+}
